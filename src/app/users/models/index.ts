@@ -10,6 +10,7 @@ import Subscription from './subscription.model'
 import Transaction from './transaction.model'
 import User from './user.model'
 import Product from './product.model'
+import Enquiry from '../../enquiries/models/enquiry.model'
 
 User.hasOne(VirtualOffice)
 VirtualOffice.belongsTo(User)
@@ -110,4 +111,5 @@ export {
   Ngo,
   Industry,
   Product,
+  Enquiry,
 }
