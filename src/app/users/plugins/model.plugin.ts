@@ -7,7 +7,7 @@ import {
   Transaction,
   User,
   VirtualOffice,
-  Industry, 
+  Industry,
   Product,
   Enquiry,
 } from '../models'
