@@ -28,6 +28,7 @@ export default fp(async function (fastify) {
       Industry,
       VirtualOffice,
       Product,
+      Enquiry,
     }
 
     done()
