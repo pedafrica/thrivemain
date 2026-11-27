@@ -7,16 +7,14 @@ export const enquirySchema = Type.Object({
     Type.Literal('legal_support'),
   ]),
 
-  fullName: Type.String({ minLength: 2, maxLength: 255 }),
+  fullName: Type.String({ minLength: 2, maxLength: 150 }),
   email: Type.String({ format: 'email', maxLength: 255 }),
-  phone: Type.String({ minLength: 5, maxLength: 50 }),
+  phone: Type.String({ minLength: 5, maxLength: 40 }),
 
   country: Type.String({ minLength: 2, maxLength: 100 }),
   state: Type.Optional(Type.String({ maxLength: 100 })),
 
-  organisationName: Type.Optional(
-    Type.String({ maxLength: 255 })
-  ),
+  organisationName: Type.String({ minLength: 2, maxLength: 200 }),
 
   details: Type.Record(Type.String(), Type.Any()),
 })
