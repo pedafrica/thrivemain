@@ -9,6 +9,7 @@ import {
   VirtualOffice,
   Industry,
   Product,
+  Enquiry,
 } from '../models'
 import Addon from '../../../app/addons/model'
 
@@ -28,6 +29,7 @@ export default fp(async function (fastify) {
       Industry,
       VirtualOffice,
       Product,
+      Enquiry,
     }
 
     done()
