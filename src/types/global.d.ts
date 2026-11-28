@@ -16,6 +16,7 @@ import { IVOffice } from "modules/virtual-office/models/virtualOffice.model";
 import { INGO } from "../app/users/models/ngo.model";
 import { IIndustry } from "../app/users/models/industry.model";
 import { IProduct } from "../app/users/models/product.model";
+import Enquiry from "../app/enquiries/models/enquiry.model";
 
 // import {
 //   FastifyRouteSchemaDef,
@@ -74,6 +75,7 @@ declare module "fastify" {
       Ngo: ModelDefined<INGO, {}>;
       Industry: ModelDefined<IIndustry, {}>;
       Product: ModelDefined<IProduct, {}>;
+      Enquiry: typeof Enquiry;
     };
     // authenticate: RouteHandlerMethod
   }

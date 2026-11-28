@@ -13,7 +13,7 @@
     "start": "npm run build && node build/server.js",
     "start:pm2": "pm2 start build/server.js --watch",
     "dev": "ts-node-dev --clear --transpile-only --respawn -r tsconfig-paths/register src/server.ts -host",
-    "devClient": "ts-node-dev --clear --respawn src/test-client/index.client.ts"
+    "devClient": "ts-node-dev --clear --respawn src/test-client/index.client.ts",
     "migrate:enquiries": "ts-node -r tsconfig-paths/register src/database/run-enquiries-migration.ts"
   },
   "keywords": [],

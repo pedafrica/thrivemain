@@ -1,6 +1,5 @@
 import sequelize from '../config/sequelize.config'
-import { up } from './migrations/create-enquiries-table'
-
+import { up } from './migration/create-enquiries-table'
 const runMigration = async () => {
   try {
     await sequelize.authenticate()
